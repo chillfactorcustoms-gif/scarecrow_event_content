@@ -1,0 +1,10 @@
+{
+  "popup_enabled": true,
+  "event_title": "Featured Event",
+  "event_description": "Enter your event description here.",
+  "event_date": "",
+	"event_location": "",
+  "ticket_url": "",
+  "button_text": "BUY TICKETS",
+  "event_image": ""
+}
