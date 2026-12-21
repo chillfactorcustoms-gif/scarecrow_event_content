@@ -1,10 +1,10 @@
 {
   "popup_enabled": true,
-  "event_title": "Pink Unicorn",
+  "event_title": "Halloween",
   "event_description": "Test gif file",
-  "event_date": "12/20/2026",
-  "event_location": "RAVENSVILLE",
+  "event_date": "12/20/2027",
+  "event_location": "RAVENSVILLEs",
   "ticket_url": "https://hauntpay.com/",
-  "button_text": "KYLE FOR SALE",
-  "event_image": "/images/a_3x3_grid_spritesheet_9_panels_of_the_same_cute.png"
+  "button_text": "KYLE",
+  "event_image": "/images/placeholder.jpeg"
 }
