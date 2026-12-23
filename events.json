@@ -1,0 +1,18 @@
+
+{
+  "events": [
+    {
+      "title": "Example Event",
+      "date": "2027-01-15",
+      "time": "6:00 PM - 10:00 PM",
+      "venue": "Event Venue",
+      "city": "Fresno, CA",
+      "description": "Event description will appear here.",
+      "image": "img/events/example_event.jpg",
+      "ticket_url": "",
+      "button_text": "DETAILS COMING SOON",
+      "featured": true,
+      "published": false
+    }
+  ]
+}
