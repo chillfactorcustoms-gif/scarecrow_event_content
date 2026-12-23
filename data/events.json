@@ -1,17 +1,16 @@
-
 {
   "events": [
     {
-      "title": "Example Event",
-      "date": "2027-01-15",
-      "time": "6:00 PM - 10:00 PM",
-      "venue": "Event Venue",
-      "city": "Fresno, CA",
-      "description": "Event description will appear here.",
-      "image": "img/events/example_event.jpg",
-      "ticket_url": "",
-      "button_text": "DETAILS COMING SOON",
-      "featured": true,
+      "title": "2 Ravens",
+      "date": "Feb 14, 2027",
+      "time": "6-8pm",
+      "venue": "123 Sanger",
+      "city": "Sanger",
+      "description": "Test event",
+      "image": "https://hauntpay.com/",
+      "ticket_url": "https://hauntpay.com/",
+      "button_text": "2 for 1",
+      "featured": false,
       "published": false
     }
   ]
