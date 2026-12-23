@@ -104,10 +104,10 @@ collections:
                 name: "description"
                 widget: "text"
 
-              - label: "Event Image URL"
+              - label: "Event Image"
                 name: "image"
-                widget: "string"
-                hint: "Enter the complete image URL or website image path."
+                widget: "image"
+                required: false
 
               - label: "Ticket URL"
                 name: "ticket_url"
