@@ -12,6 +12,19 @@
       "button_text": "2 for 1",
       "featured": true,
       "published": true
+    },
+    {
+      "title": "Free Dinner",
+      "date": "Kyle’s House",
+      "time": "6pm",
+      "venue": "123 E Ravenville Ave",
+      "city": "Easton",
+      "description": "All you can eat steak and lobster",
+      "image": "/images/81823826574__C28ED8AA-20CD-4DDE-BB16-92FAD20899EA.jpeg",
+      "ticket_url": "www.hauntpay.com",
+      "button_text": "Free Food",
+      "featured": false,
+      "published": true
     }
   ]
 }
