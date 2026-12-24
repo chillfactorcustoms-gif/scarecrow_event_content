@@ -1,10 +1,11 @@
 {
   "popup_enabled": true,
-  "event_title": "Halloween",
-  "event_description": "Test gif file",
-  "event_date": "12/20/2027",
-  "event_location": "RAVENSVILLEs",
-  "ticket_url": "https://hauntpay.com/",
-  "button_text": "KYLE",
-  "event_image": "/images/placeholder.jpeg"
+  "event_title": "Featured Event",
+  "event_description": "Enter your event description here.",
+  "event_date": "",
+  "event_location": "",
+  "master_ticket_url": "",
+  "ticket_url": "",
+  "button_text": "BUY TICKETS",
+  "event_image": ""
 }

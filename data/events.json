@@ -1,30 +1,18 @@
+
 {
   "events": [
     {
-      "title": "2 Ravens",
-      "date": "Feb 14, 2027",
-      "time": "6-8pm",
-      "venue": "123 Sanger",
-      "city": "Sanger",
-      "description": "Test event",
-      "image": "/images/B248CE6B-CFFA-4FA1-9EB7-A62996054531.png",
-      "ticket_url": "https://hauntpay.com/",
-      "button_text": "2 for 1",
+      "title": "Example Event",
+      "date": "2027-01-15",
+      "time": "6:00 PM - 10:00 PM",
+      "venue": "Event Venue",
+      "city": "Fresno, CA",
+      "description": "Event description will appear here.",
+      "image": "img/events/example_event.jpg",
+      "ticket_url": "",
+      "button_text": "DETAILS COMING SOON",
       "featured": true,
-      "published": true
-    },
-    {
-      "title": "Free Dinner",
-      "date": "Kyle’s House",
-      "time": "6pm",
-      "venue": "123 E Ravenville Ave",
-      "city": "Easton",
-      "description": "All you can eat steak and lobster",
-      "image": "/images/81823826574__C28ED8AA-20CD-4DDE-BB16-92FAD20899EA.jpeg",
-      "ticket_url": "www.hauntpay.com",
-      "button_text": "Free Food",
-      "featured": false,
-      "published": true
+      "published": false
     }
   ]
 }
