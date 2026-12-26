@@ -1,0 +1,10 @@
+{
+  "weather_enabled": true,
+  "primary_location": "Fresno, CA",
+  "secondary_weather_enabled": false,
+  "secondary_location": "",
+  "primary_latitude": 36.7378,
+  "primary_longitude": -119.7871,
+  "secondary_latitude": null,
+  "secondary_longitude": null
+}

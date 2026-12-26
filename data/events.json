@@ -7,7 +7,7 @@
       "venue": "Event Venue",
       "city": "Fresno, CA",
       "description": "Event description will appear here.",
-      "image": "img/events/example_event.jpg",
+      "image": "images/placeholder.jpeg",
       "ticket_url": "",
       "button_text": "DETAILS COMING SOON",
       "featured": true,
