@@ -1,4 +1,3 @@
-
 backend:
   name: github
   repo: chillfactorcustoms-gif/scarecrow_event_content
@@ -10,6 +9,7 @@ media_folder: "images"
 public_folder: "images"
 
 collections:
+  # FEATURED EVENT AND SITE-WIDE MASTER TICKET BUTTON
   - name: "featured_event"
     label: "Featured Event"
     files:
@@ -20,36 +20,138 @@ collections:
           - label: "Show Popup"
             name: "popup_enabled"
             widget: "boolean"
-
           - label: "Event Title"
             name: "event_title"
             widget: "string"
-
           - label: "Event Description"
             name: "event_description"
             widget: "text"
-
           - label: "Event Date"
             name: "event_date"
             widget: "string"
-
+            required: false
           - label: "Event Location"
             name: "event_location"
             widget: "string"
-
-          - label: "Master Ticket Link (updates standard BUY TICKETS buttons)"
+            required: false
+          - label: "Master Ticket Link"
             name: "master_ticket_url"
             widget: "string"
-
-          - label: "Popup Ticket Link Override (optional)"
+            required: false
+          - label: "Master Ticket Button Text"
+            name: "master_button_text"
+            widget: "string"
+            default: "BUY TICKETS"
+          - label: "Popup Ticket Link Override"
             name: "ticket_url"
             widget: "string"
             required: false
-
-          - label: "Button Text"
+          - label: "Popup Ticket Button Text"
             name: "button_text"
             widget: "string"
-
+            default: "BUY TICKETS"
           - label: "Event Image"
             name: "event_image"
             widget: "image"
+            required: false
+
+  # UPCOMING EVENTS: MULTIPLE ITEMS STORED IN data/events.json
+  - name: "upcoming_events"
+    label: "Upcoming Events"
+    files:
+      - name: "events"
+        label: "Upcoming Event List"
+        file: "data/events.json"
+        fields:
+          - name: "events"
+            label: "Events"
+            label_singular: "Event"
+            widget: "list"
+            summary: "{{fields.title}} · {{fields.date}}"
+            fields:
+              - name: "title"
+                label: "Event Title"
+                widget: "string"
+              - name: "date"
+                label: "Event Date"
+                widget: "string"
+              - name: "time"
+                label: "Event Time"
+                widget: "string"
+                required: false
+              - name: "venue"
+                label: "Venue"
+                widget: "string"
+              - name: "city"
+                label: "City"
+                widget: "string"
+              - name: "description"
+                label: "Description"
+                widget: "text"
+                required: false
+              - name: "image"
+                label: "Event Image"
+                widget: "image"
+                required: false
+              - name: "ticket_url"
+                label: "Individual Event Ticket Link"
+                widget: "string"
+                required: false
+              - name: "button_text"
+                label: "Ticket Button Text"
+                widget: "string"
+                default: "BUY TICKETS"
+              - name: "featured"
+                label: "Featured Event"
+                widget: "boolean"
+                default: false
+              - name: "published"
+                label: "Publish Event"
+                widget: "boolean"
+                default: false
+
+  # LIVE WEATHER SETTINGS
+  - name: "weather_settings"
+    label: "Live Weather Settings"
+    files:
+      - name: "weather"
+        label: "Weather Controls"
+        file: "data/weather.json"
+        fields:
+          - name: "weather_enabled"
+            label: "Enable Live Weather"
+            widget: "boolean"
+            default: true
+          - name: "primary_location"
+            label: "Primary Weather Location Name"
+            widget: "string"
+            default: "Fresno, CA"
+          - name: "primary_latitude"
+            label: "Primary Latitude"
+            widget: "number"
+            value_type: "float"
+            default: 36.7378
+          - name: "primary_longitude"
+            label: "Primary Longitude"
+            widget: "number"
+            value_type: "float"
+            default: -119.7871
+          - name: "secondary_weather_enabled"
+            label: "Enable Second Weather Location"
+            widget: "boolean"
+            default: false
+          - name: "secondary_location"
+            label: "Second Weather Location Name"
+            widget: "string"
+            required: false
+            default: ""
+          - name: "secondary_latitude"
+            label: "Second Location Latitude"
+            widget: "number"
+            value_type: "float"
+            required: false
+          - name: "secondary_longitude"
+            label: "Second Location Longitude"
+            widget: "number"
+            value_type: "float"
+            required: false
